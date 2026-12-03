@@ -1,6 +1,6 @@
 cask "window-switcher" do
-  version "0.1.0"
-  sha256 "31ea84a4ad00098df94746c0e74267db0a10ea48eafb76815130e1f2f5befaf3"
+  version "0.4.1"
+  sha256 "a960c2f62dc664e1abcc83cbebe0ab28112b43d5df0f1522850a986087f135f3"
 
   url "https://github.com/parleer/window-switcher/releases/download/v#{version}/WindowSwitcher-#{version}.dmg"
   name "Window Switcher"
